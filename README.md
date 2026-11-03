@@ -24,7 +24,7 @@ Python, asyncio, HTTPX, BeautifulSoup, Pydantic, Typer, Rich, pytest, mypy, Ruff
 ## Installation
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/1nOnlyVishnu/concurrent-web-fetcher.git
 cd Concurrent-web-fetcher
 
 python -m venv .venv
