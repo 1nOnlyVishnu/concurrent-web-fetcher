@@ -5,14 +5,15 @@ build-backend = "hatchling.build"
 [project]
 name = "concurrent-web-fetcher"
 version = "0.1.0"
-description = "concurrent web fetcher"
+description = "A concurrent web fetcher built with Python"
 requires-python = ">=3.12"
 dependencies = [
-    "httpx",
-    "typer",
-    "rich",
-    "beautifulsoup4",
-    "pydantic"
+    "httpx>=0.28",
+    "typer>=0.15",
+    "rich>=13",
+    "beautifulsoup4>=4.13",
+    "pydantic>=2.9",
+    "typer"
 ]
 
 [project.scripts]
@@ -21,13 +22,19 @@ fetcher = "fetcher.cli:app"
 [tool.hatch.build.targets.wheel]
 packages = ["src/fetcher"]
 
-[tool.pytest.ini_options]
-asyncio_mode = "auto"
-asyncio_default_fixture_loop_scope = "function"
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E","F","I","UP","SIM","ASYNC"]
 
 [tool.mypy]
 strict = true
+python_version = "3.12"
+files = ["src", "tests", "scripts"]
 
-[tool.ruff]
-line-length = 88
-target-version = "py312"
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
