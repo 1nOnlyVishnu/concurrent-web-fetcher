@@ -1,0 +1,64 @@
+{"level": "INFO", "message": "HTTP Request: GET https://pypi.org/robots.txt \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://pypi.org \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "Page fetched successfully", "url": "https://pypi.org", "attempt": 1}
+{"level": "INFO", "message": "HTTP Request: GET https://github.com/robots.txt \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://www.microsoft.com/robots.txt \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://www.wikipedia.org/robots.txt \"HTTP/1.1 301 Moved Permanently\""}
+{"level": "INFO", "message": "HTTP Request: GET https://www.djangoproject.com/robots.txt \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://www.apple.com/robots.txt \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://developer.mozilla.org/robots.txt \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://github.com \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://www.cloudflare.com/robots.txt \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://fastapi.tiangolo.com/robots.txt \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://docs.python.org/robots.txt \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://www.openai.com/robots.txt \"HTTP/1.1 308 Permanent Redirect\""}
+{"level": "INFO", "message": "HTTP Request: GET https://www.microsoft.com \"HTTP/1.1 302 Moved Temporarily\""}
+{"level": "INFO", "message": "HTTP Request: GET https://www.python.org/robots.txt \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://www.docker.com/robots.txt \"HTTP/1.1 403 Forbidden\""}
+{"level": "INFO", "message": "HTTP Request: GET https://developer.mozilla.org \"HTTP/1.1 302 Found\""}
+{"level": "WARNING", "message": "Blocked by robots.txt", "url": "https://www.docker.com"}
+{"level": "INFO", "message": "HTTP Request: GET https://www.apple.com \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://www.python.org \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://fastapi.tiangolo.com \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://developer.mozilla.org/en-US/ \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "Page fetched successfully", "url": "https://www.python.org", "attempt": 1}
+{"level": "INFO", "message": "Page fetched successfully", "url": "https://fastapi.tiangolo.com", "attempt": 1}
+{"level": "INFO", "message": "HTTP Request: GET https://www.djangoproject.com \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://www.mozilla.org/robots.txt \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://www.google.com/robots.txt \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "Page fetched successfully", "url": "https://www.apple.com", "attempt": 1}
+{"level": "INFO", "message": "HTTP Request: GET https://www.microsoft.com/en-in \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://www.cloudflare.com \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://redis.io/robots.txt \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://realpython.com/robots.txt \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "Page fetched successfully", "url": "https://github.com", "attempt": 1}
+{"level": "INFO", "message": "Page fetched successfully", "url": "https://developer.mozilla.org", "attempt": 1}
+{"level": "INFO", "message": "Page fetched successfully", "url": "https://www.djangoproject.com", "attempt": 1}
+{"level": "INFO", "message": "Page fetched successfully", "url": "https://www.microsoft.com", "attempt": 1}
+{"level": "WARNING", "message": "Blocked by robots.txt", "url": "https://www.google.com"}
+{"level": "INFO", "message": "Page fetched successfully", "url": "https://www.cloudflare.com", "attempt": 1}
+{"level": "INFO", "message": "HTTP Request: GET https://www.mozilla.org \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://en.wikipedia.org/robots.txt \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "Page fetched successfully", "url": "https://www.mozilla.org", "attempt": 1}
+{"level": "INFO", "message": "HTTP Request: GET https://redis.io \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://realpython.com \"HTTP/1.1 403 Forbidden\""}
+{"level": "INFO", "message": "HTTP Request: GET https://httpbin.org/robots.txt \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://docs.python.org/3/library/asyncio.html \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "Page fetched successfully", "url": "https://docs.python.org/3/library/asyncio.html", "attempt": 1}
+{"level": "INFO", "message": "HTTP Request: GET https://openai.com/robots.txt \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://www.openai.com \"HTTP/1.1 308 Permanent Redirect\""}
+{"level": "INFO", "message": "Page fetched successfully", "url": "https://redis.io", "attempt": 1}
+{"level": "INFO", "message": "HTTP Request: GET https://www.ubuntu.com/robots.txt \"HTTP/1.1 301 Moved Permanently\""}
+{"level": "INFO", "message": "HTTP Request: GET https://httpbin.org/html \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "Page fetched successfully", "url": "https://httpbin.org/html", "attempt": 1}
+{"level": "INFO", "message": "HTTP Request: GET https://openai.com/ \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://www.postgresql.org/robots.txt \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "Page fetched successfully", "url": "https://www.openai.com", "attempt": 1}
+{"level": "INFO", "message": "HTTP Request: GET https://www.wikipedia.org \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "Page fetched successfully", "url": "https://www.wikipedia.org", "attempt": 1}
+{"level": "INFO", "message": "HTTP Request: GET https://www.postgresql.org \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "Page fetched successfully", "url": "https://www.postgresql.org", "attempt": 1}
+{"level": "INFO", "message": "HTTP Request: GET https://ubuntu.com/robots.txt \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "HTTP Request: GET https://www.ubuntu.com \"HTTP/1.1 301 Moved Permanently\""}
+{"level": "INFO", "message": "HTTP Request: GET https://ubuntu.com/ \"HTTP/1.1 200 OK\""}
+{"level": "INFO", "message": "Page fetched successfully", "url": "https://www.ubuntu.com", "attempt": 1}

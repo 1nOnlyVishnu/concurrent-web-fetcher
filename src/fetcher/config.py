@@ -7,7 +7,7 @@ DEFAULT_USER_AGENT = "vishnu-bot/0.1 (+https://github.com/1nOnlyVishnu/concurren
 @dataclass(frozen=True, slots=True)
 class FetchConfig:
     max_concurrency: int = 10
-    requests_per_second: float = 10.0 
+    requests_per_second: float = 2.0 
     timeout_seconds: float = 10.0
     max_attempts: int = 4 # 1 try + 3 retries
     backoff_base: float = 0.5 # first retry
