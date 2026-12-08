@@ -22,9 +22,7 @@ class HostRateLimiter:
             now = time.monotonic()
             scheduled = self.next_request.get(host, now)
 
-            self.next_request[host] = (
-                max(now, scheduled) + self.interval
-            )
+            self.next_request[host] = max(now, scheduled) + self.interval
 
         delay = max(0.0, scheduled - now)
 

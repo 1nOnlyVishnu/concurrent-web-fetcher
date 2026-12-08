@@ -1,8 +1,9 @@
 import json
-from pathlib import Path
 import logging
+from pathlib import Path
 
 from fetcher.models import Page
+
 
 class JSONFormatter(logging.Formatter):
     def format(self, record: logging.LogRecord) -> str:

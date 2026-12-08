@@ -1,13 +1,16 @@
-from pydantic import BaseModel, HttpUrl
 from datetime import datetime
 from enum import StrEnum
 
+from pydantic import BaseModel, HttpUrl
+
+
 class Status(StrEnum):
     OK = "ok"
-    HTTP_ERROR= "http_error"
-    NETWORK_ERROR= "network_error"
-    BLOCKED= "blocked_by_robots"
-    NOT_HTML= "not_html"
+    HTTP_ERROR = "http_error"
+    NETWORK_ERROR = "network_error"
+    BLOCKED = "blocked_by_robots"
+    NOT_HTML = "not_html"
+
 
 class Page(BaseModel):
     url: HttpUrl
@@ -21,6 +24,3 @@ class Page(BaseModel):
     text: str | None = None
     word_count: int | None = None
     error: str | None = None
-
-
-

@@ -1,15 +1,3 @@
-# import typer
-
-# app = typer.Typer()
-
-# @app.command()
-
-# def main() -> None:
-#     typer.echo("Concurrent web fetcher")
-
-# if __name__ == "__main__":
-#     app()
-
 import asyncio
 import logging
 from pathlib import Path
@@ -29,12 +17,8 @@ console = Console()
 @app.command()
 def main(
     urls_file: Path = typer.Argument(..., exists=True, readable=True),
-    output: Path = typer.Option(
-        Path("results.jsonl"), "--output", "-o"
-    ),
-    log_file: Path = typer.Option(
-        Path("fetcher.log"), "--log-file"
-    ),
+    output: Path = typer.Option(Path("results.jsonl"), "--output", "-o"),
+    log_file: Path = typer.Option(Path("fetcher.log"), "--log-file"),
     concurrency: int = typer.Option(10, min=1),
     requests_per_second: float = typer.Option(2.0, min=0.1),
 ) -> None:
@@ -50,10 +34,7 @@ def main(
     urls = list(dict.fromkeys(urls))
 
     # Skip SVG image URLs.
-    urls = [
-        url for url in urls
-        if not urlparse(url).path.lower().endswith(".svg")
-    ]
+    urls = [url for url in urls if not urlparse(url).path.lower().endswith(".svg")]
 
     config = FetchConfig(
         max_concurrency=concurrency,
