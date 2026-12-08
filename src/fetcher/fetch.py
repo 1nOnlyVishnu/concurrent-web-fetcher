@@ -9,13 +9,13 @@ from datetime import UTC, datetime
 from email.utils import parsedate_to_datetime
 
 import httpx
+from pydantic import HttpUrl
 
 from fetcher.clean import clean_html
 from fetcher.config import FetchConfig
 from fetcher.models import Page, Status
 from fetcher.rate_limit import HostRateLimiter
 from fetcher.robots import RobotsChecker
-from pydantic import HttpUrl
 
 logger = logging.getLogger(__name__)
 
